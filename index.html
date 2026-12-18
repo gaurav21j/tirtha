@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An illustrated guide to Char Dham, the 12 Jyotirlingas and 51 Shakti Peetha entries, with an interactive pilgrimage map.">
+  <title>Tirtha — A guide to sacred journeys</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="places.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Tirtha home"><img src="mark.svg" width="36" height="36" alt="">Tirtha<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#collections">Collections</a>
+        <a href="#directory">Directory</a>
+        <a href="#travel">Travel notes</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="atlas" id="atlas" aria-labelledby="headline">
+      <div class="wrap atlas-layout">
+        <div class="atlas-intro">
+          <h1 id="headline">Sacred places.<br><em>Timeless journeys.</em></h1>
+          <p>Discover India’s sacred pilgrimage destinations, from Char Dham to the Jyotirlingas and Shakti Peethas.</p>
+          <div class="atlas-switch" role="group" aria-label="Map collection">
+            <button type="button" data-map-layer="chardham" aria-label="Char Dham" aria-pressed="true">Char Dham</button>
+            <button type="button" data-map-layer="jyotirlinga" aria-pressed="false">12 Jyotirlingas</button>
+            <button type="button" data-map-layer="peetha" aria-pressed="false">51 Shakti Peethas</button>
+          </div>
+          <p class="atlas-status" id="atlas-status" role="status"></p>
+          <noscript><p>Enable JavaScript to switch map collections and open shrine guides.</p></noscript>
+          <a class="atlas-directory" id="atlas-directory" href="#directory">Browse the collection <span aria-hidden="true">&darr;</span></a>
+        </div>
+        <figure class="atlas-figure">
+          <div class="atlas-board" id="atlas-board" data-layer="chardham">
+            <img class="atlas-outline" src="india-outline.svg" alt="India with state and union territory boundaries">
+            <svg class="atlas-lines" id="atlas-lines" viewBox="0 0 680 600" aria-hidden="true"></svg>
+            <div class="atlas-pins" id="atlas-pins" role="group" aria-label="Shrine map pins"></div>
+          </div>
+          <div class="atlas-preview" id="atlas-preview" role="region" aria-labelledby="preview-title" hidden>
+            <h2 id="preview-title" tabindex="-1"></h2>
+            <button class="preview-close" type="button" aria-label="Close destination preview">&times;</button>
+            <p class="preview-location"></p>
+            <p class="preview-story"></p>
+            <a class="preview-link">View destination guide &rarr;</a>
+          </div>
+          <figcaption>
+            Locations are approximate. Boundaries are for orientation.
+            <a href="https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/">Map: DataMeet / geoBoundaries</a>
+            (<a href="https://creativecommons.org/licenses/by/2.5/in/">CC BY 2.5 IN</a>)<br>
+            Photo: <a href="https://commons.wikimedia.org/wiki/File:Badrinath_Temple-_Uttarakhand.jpg">Arpita Tripathy / Wikimedia Commons</a> &middot;
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> &middot; Resized and cropped to fit
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap collections section" id="collections" aria-labelledby="collections-title">
+      <h2 id="collections-title">Explore the collections</h2>
+      <p class="intro">Browse three collections of sacred places and the traditions that connect them.</p>
+      <div class="collection-grid">
+        <a href="#directory" class="collection dham" data-collection="chardham">
+          <div class="collection-top"><span class="collection-icon" aria-hidden="true">&#10022;</span><span class="count">4 SHRINES</span></div>
+          <h3>Char Dham</h3>
+          <p>Explore the all-India circuit: Badrinath in the north, Dwarka in the west, Puri in the east and Rameswaram in the south.</p>
+          <span class="card-action">Explore Char Dham <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a href="#directory" class="collection shiva" data-collection="jyotirlinga">
+          <div class="collection-top"><span class="collection-icon" aria-hidden="true">&#9830;</span><span class="count">12 SHRINES</span></div>
+          <h3>Jyotirlingas</h3>
+          <p>From Somnath to Rameswaram, follow the twelve shrines where Shiva is traditionally revered as a pillar of light.</p>
+          <span class="card-action">Explore Jyotirlingas <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a href="#directory" class="collection shakti" data-collection="peetha">
+          <div class="collection-top"><span class="collection-icon" aria-hidden="true">&#10047;</span><span class="count">51 TRADITIONAL ENTRIES</span></div>
+          <h3>Shakti Peethas</h3>
+          <p>Discover the sacred seats of the Goddess linked to the story of Sati, in India and across South Asia.</p>
+          <span class="card-action">Explore Shakti Peethas <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="directory section" id="directory" aria-labelledby="directory-title">
+      <div class="wrap">
+        <h2 id="directory-title" tabindex="-1">Find a sacred place</h2>
+        <p class="intro">Browse by tradition or look up a shrine by name, region or country.</p>
+        <div class="directory-controls">
+          <div class="filters" role="group" aria-label="Filter by tradition">
+            <button type="button" aria-pressed="true" data-filter="all">All sites</button>
+            <button type="button" aria-pressed="false" data-filter="chardham">Char Dham</button>
+            <button type="button" aria-pressed="false" data-filter="jyotirlinga">Jyotirlingas</button>
+            <button type="button" aria-pressed="false" data-filter="peetha">Shakti Peethas</button>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <span class="sr-only">Search the directory</span>
+            <input id="query" type="search" placeholder="Search a place or region&hellip;">
+          </label>
+        </div>
+        <p class="result-count" id="result-count" role="status"></p>
+        <ul class="place-grid" id="places"></ul>
+        <button class="button more" type="button" id="more" hidden>Show more places <span aria-hidden="true">&darr;</span></button>
+        <noscript><p>Enable JavaScript to browse and search the directory, or use the references below.</p></noscript>
+      </div>
+    </section>
+
+    <section class="wrap section travel" id="travel" aria-labelledby="travel-title">
+      <h2 id="travel-title">Plan your pilgrimage</h2>
+      <div class="travel-grid">
+        <div><h3>Check with the shrine</h3><p>Confirm darshan hours, booking requirements, dress codes and photography rules with the temple or local authorities before leaving.</p></div>
+        <div><h3>Check the route</h3><p>Weather, road closures and seasonal access can affect your visit. For cross-border journeys, verify current permits and entry requirements.</p></div>
+        <div><h3>Respect local traditions</h3><p>Some sacred names have more than one traditional location. Where a location is uncertain, this guide leaves out map directions rather than guessing.</p></div>
+      </div>
+      <details class="references">
+        <summary>About the listings and sources</summary>
+        <p>Char Dham here means the four shrines across India, not Uttarakhand's Chota Char Dham. Badrinath belongs to both circuits. Rameswaram is also one of the twelve Jyotirlingas.</p>
+        <p>The Jyotirlinga listings follow a widely used set of twelve. Alternate identifications are noted where relevant. The Shakti Peetha directory follows one 51-entry Pithanirnaya list, not a universal list. It includes sites outside present-day India as well as entries whose modern locations are debated or unknown.</p>
+        <ul>
+          <li><a href="https://www.gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html">Gujarat Tourism: Dwarkadhish and the four Char Dham shrines</a></li>
+          <li><a href="https://www.12-jyotirlinga.com/">The Journey of Light: Jyotirlinga directory</a></li>
+          <li><a href="https://durgashakti.org/temples/shakti-peethas/">DurgaShakti: 51 Shakti Peethas and variant identifications</a></li>
+          <li><a href="https://sanskritdocuments.org/doc_devii/shaktipIThAni.html">Sanskrit Documents: Pithanirnaya (variant text)</a></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner"><a class="brand" href="#" aria-label="Tirtha home"><img src="mark.svg" width="32" height="32" alt="">Tirtha<span>.</span></a><p>A guide to sacred journeys.</p><a href="#main">Back to top &uarr;</a></div>
+  </footer>
+
+</body>
+</html>

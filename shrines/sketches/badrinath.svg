@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" width="620" height="390">
+  <defs>
+    <radialGradient id="wash"><stop stop-color="#fcf1d8"/><stop offset="1" stop-color="#efe0c4"/></radialGradient>
+    <pattern id="paper" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h1m1 3h1" stroke="#986c4c" stroke-opacity=".16" stroke-width=".5"/></pattern>
+  </defs>
+  <rect width="620" height="390" fill="url(#wash)"/>
+  <rect width="620" height="390" fill="url(#paper)"/>
+  <circle cx="413" cy="139" r="66" fill="none" stroke="#a0784e" stroke-opacity=".31"/>
+  <g fill="none" stroke="#a0784e" stroke-width="1.25" opacity=".55"><path d="m0 250 95-88 42 21 70-79 54 43 82-93 68 67 40-22 129 123m-451-95 54-22 24-23 23 41 22-4m39-17 42-46 20 57 21-14 40 22" fill="none" /></g>
+  <g stroke="#614d39" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M145 320h330l-18-14H163zm19-14h292l-13-14H177z" fill="#c4ab90" /><path d="M178 292V199h56v-26h151v26h57v93z" fill="#bf6555" /><path d="M234 173l18-26h116l17 26zm33-26v-23h86v23zm-6-23 49-37 49 37z" fill="#d9ab70" /><path d="M179 210h262m-262 16h262m-262 50h262m-210-90h158m-135-28h110" fill="none" stroke="#f3d9ac" stroke-width="4"/><path d="M251 292v-42q59 -118 118 0v42z" fill="#537d83" /><path d="M268 292v-41q42 -84 84 0v41z" fill="#e8bc78" /><path d="M286 292v-41q24 -48 48 0v41z" fill="#5b4637" /><path d="M197 264v-18.5q10.5 -21 21 0v18.5zM402 264v-18.5q10.5 -21 21 0v18.5zM295 154v-10q15 -30 30 0v10z" fill="#ecd7b2" /></g>
+  <path d="M150 360l6 -2M247 343l7 -3M344 326l8 -4M441 309l9 -5M538 346l10 -2M42 329l11 -3M139 312l12 -4M236 349l13 -5M333 332l14 -2M430 315l15 -3M527 352l16 -4M31 335l17 -5M128 318l18 -2M225 355l6 -3M322 338l7 -4M419 321l8 -5M516 358l9 -2M20 341l10 -3M117 324l11 -4M214 307l12 -5M311 344l13 -2M408 327l14 -3M505 310l15 -4M602 347l16 -5M106 330l17 -2M203 313l18 -3M300 350l6 -4M397 333l7 -5M494 316l8 -2M591 353l9 -3M95 336l10 -4M192 319l11 -5M289 356l12 -2M386 339l13 -3M483 322l14 -4M580 359l15 -5M84 342l16 -2M181 325l17 -3M278 308l18 -4M375 345l6 -5M472 328l7 -2M569 311l8 -3M73 348l9 -4M170 331l10 -5" fill="none" stroke="#a0784e" stroke-width=".9" opacity=".48"/>
+  <rect x="14" y="14" width="592" height="362" rx="2" fill="none" stroke="#956b48" stroke-opacity=".4"/>
+</svg>

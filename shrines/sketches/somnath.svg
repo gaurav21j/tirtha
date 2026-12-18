@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" width="620" height="390">
+  <defs>
+    <radialGradient id="wash"><stop stop-color="#fcf1d8"/><stop offset="1" stop-color="#efe0c4"/></radialGradient>
+    <pattern id="paper" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h1m1 3h1" stroke="#986c4c" stroke-opacity=".16" stroke-width=".5"/></pattern>
+  </defs>
+  <rect width="620" height="390" fill="url(#wash)"/>
+  <rect width="620" height="390" fill="url(#paper)"/>
+  <circle cx="413" cy="139" r="66" fill="none" stroke="#a0784e" stroke-opacity=".31"/>
+  <g fill="none" stroke="#a0784e" stroke-width="1.25" opacity=".55"><path d="M0 278q166 15 320 0t300 5M1 294q161 13 323-1t296 0M23 317h106m318-7h144m-87 33h95" fill="none" /></g>
+  <g stroke="#614d39" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M147 305v-61h61v61zm265 0v-61h61v61zM145 244l32-45 30 45m205 0 30-45 32 45" fill="#d1a274" /><path d="M115 313h390l-19 9H133zM132 305h355l18 8H115z" fill="#d0ab79" />
+   <path d="M206 305v-75h208v75z" fill="#ebd1a2" /><path d="M241 230q32-34 48-110h42q16 76 48 110z" fill="#dfb37e" /><path d="M253 221h114m-105-12h96m-91-12h85m-79-12h74m-68-12h62m-58-12h54m-51-12h48m-45-12h42m-35-18h28m-22-9h16M308 104h4m-52 120q35-40 44-103m55 103q-35-40-44-103" fill="none" /><path d="M310 102V69m0 0q20 13 45 4-25 16-45 8" fill="#a85738" />
+   <path d="M208 246h204m-204 15h204m-204 16h204m-204 14h204" fill="none" opacity=".40"/>
+   <path d="M271 244h78v61h-78z" fill="#d7b283" /><path d="M288 305v-27q22 -44 44 0v27z" fill="#704f3c" />
+   <path d="M230 279v-18.5q9.5 -19 19 0v18.5zM371 279v-18.5q9.5 -19 19 0v18.5z" fill="#aa7b51" /></g>
+  <path d="M294 331l6 -2M391 314l7 -3M488 351l8 -4M585 334l9 -5M89 317l10 -2M186 354l11 -3M283 337l12 -4M380 320l13 -5M477 357l14 -2M574 340l15 -3M78 323l16 -4M175 360l17 -5M272 343l18 -2M369 326l6 -3M466 309l7 -4M563 346l8 -5M67 329l9 -2M164 312l10 -3M261 349l11 -4M358 332l12 -5M455 315l13 -2M552 352l14 -3M56 335l15 -4M153 318l16 -5M250 355l17 -2M347 338l18 -3M444 321l6 -4M541 358l7 -5M45 341l8 -2M142 324l9 -3M239 307l10 -4M336 344l11 -5M433 327l12 -2M530 310l13 -3M34 347l14 -4M131 330l15 -5M228 313l16 -2M325 350l17 -3M422 333l18 -4M519 316l6 -5M23 353l7 -2M120 336l8 -3M217 319l9 -4M314 356l10 -5" fill="none" stroke="#a0784e" stroke-width=".9" opacity=".48"/>
+  <rect x="14" y="14" width="592" height="362" rx="2" fill="none" stroke="#956b48" stroke-opacity=".4"/>
+</svg>

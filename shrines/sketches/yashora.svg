@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" width="620" height="390">
+  <defs>
+    <radialGradient id="wash"><stop stop-color="#fcf1d8"/><stop offset="1" stop-color="#efe0c4"/></radialGradient>
+    <pattern id="paper" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h1m1 3h1" stroke="#986c4c" stroke-opacity=".16" stroke-width=".5"/></pattern>
+  </defs>
+  <rect width="620" height="390" fill="url(#wash)"/>
+  <rect width="620" height="390" fill="url(#paper)"/>
+  <circle cx="413" cy="139" r="66" fill="none" stroke="#a0784e" stroke-opacity=".31"/>
+  <g fill="none" stroke="#a0784e" stroke-width="1.25" opacity=".55"><path d="M0 258q108 24 207 8t161 9 252-10M0 289q118 36 246 10t136 4 238 8M0 321q142 26 232 6t167 7 221 3" fill="none" /></g>
+  <g stroke="#614d39" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M115 313h390l-19 9H133zM132 305h355l18 8H115z" fill="#d0ab79" />
+   <path d="M206 305v-75h208v75z" fill="#ebd1a2" /><path d="M178 233l20-29h224l20 29zm14-5h236m-228-25 30-19h161l29 19" fill="#c78a71" />
+   <path d="M208 246h204m-204 15h204m-204 16h204m-204 14h204" fill="none" opacity=".40"/>
+   <path d="M271 244h78v61h-78z" fill="#d7b283" /><path d="M288 305v-27q22 -44 44 0v27z" fill="#704f3c" />
+   <path d="M230 279v-18.5q9.5 -19 19 0v18.5zM371 279v-18.5q9.5 -19 19 0v18.5z" fill="#aa7b51" /><path d="M218 254h38m-38 7h38m107-7h38m-38 7h38" fill="none" /></g>
+  <path d="M65 354l6 -2M162 337l7 -3M259 320l8 -4M356 357l9 -5M453 340l10 -2M550 323l11 -3M54 360l12 -4M151 343l13 -5M248 326l14 -2M345 309l15 -3M442 346l16 -4M539 329l17 -5M43 312l18 -2M140 349l6 -3M237 332l7 -4M334 315l8 -5M431 352l9 -2M528 335l10 -3M32 318l11 -4M129 355l12 -5M226 338l13 -2M323 321l14 -3M420 358l15 -4M517 341l16 -5M21 324l17 -2M118 307l18 -3M215 344l6 -4M312 327l7 -5M409 310l8 -2M506 347l9 -3M603 330l10 -4M107 313l11 -5M204 350l12 -2M301 333l13 -3M398 316l14 -4M495 353l15 -5M592 336l16 -2M96 319l17 -3M193 356l18 -4M290 339l6 -5M387 322l7 -2M484 359l8 -3M581 342l9 -4M85 325l10 -5" fill="none" stroke="#a0784e" stroke-width=".9" opacity=".48"/>
+  <rect x="14" y="14" width="592" height="362" rx="2" fill="none" stroke="#956b48" stroke-opacity=".4"/>
+</svg>
