@@ -8,6 +8,8 @@ The atlas opens on Char Dham: Badrinath, Dwarka, Puri, and Rameswaram. This is t
 
 Open [index.html](./index.html) directly in a modern browser. The ready-to-preview files do not need a build or dependency installation. To publish, serve the HTML, CSS, JS and image assets together on any static host, including the complete [shrines](./shrines/) directory.
 
+At widths of 510px or less, the homepage and shrine headers use a three-line menu icon. Without JavaScript, the navigation links remain visible.
+
 ## Edit the guide
 
 Update shrine records in [destinations.json](./destinations.json). Keep IDs stable for existing guide URLs. `coordinates` are optional `[latitude, longitude]` orientation points; omit them for unresolved sites and name the specific tradition in the description if an alternate identification is plotted. Optional `preview` copy overrides the guide's `story` in the map preview. The guide's Google Maps link is separate: leave its `map` field empty when the site has alternate identifications.
